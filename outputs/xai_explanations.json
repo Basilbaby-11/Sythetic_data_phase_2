@@ -1,0 +1,176 @@
+{
+    "gaussian_noise": {
+        "scores": {
+            "augmentation_name": "gaussian_noise",
+            "fidelity": 0.81005291005291,
+            "utility": 0.9555900678536432,
+            "privacy": 0.0023923210358278157,
+            "sdqi": 0.706735655369787
+        },
+        "fidelity_analysis": "Fidelity Score: 0.81. The distribution of these features differs most from real data: FBS over 120 (KS=0.44), Exercise angina (KS=0.32), Sex (KS=0.32). ",
+        "utility_analysis": "Utility Score: 0.96. Synthetic model key drivers: Thallium, Number of vessels fluro, Chest pain type. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.00. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.71. Fidelity Score: 0.81. The distribution of these features differs most from real data: FBS over 120 (KS=0.44), Exercise angina (KS=0.32), Sex (KS=0.32).  Utility Score: 0.96. Synthetic model key drivers: Thallium, Number of vessels fluro, Chest pain type. Model generalizes reasonably well. Privacy Score: 0.00. High risk of leakage (close to real records). "
+    },
+    "multiplicative_noise": {
+        "scores": {
+            "augmentation_name": "multiplicative_noise",
+            "fidelity": 0.8751322751322751,
+            "utility": 0.9555555555555556,
+            "privacy": 0.007802187650720578,
+            "sdqi": 0.7338355698052764
+        },
+        "fidelity_analysis": "Fidelity Score: 0.88. The distribution of these features differs most from real data: Sex (KS=0.30), EKG results (KS=0.26), Slope of ST (KS=0.26). ",
+        "utility_analysis": "Utility Score: 0.96. Synthetic model key drivers: Chest pain type, Thallium, Number of vessels fluro. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.01. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.73. Fidelity Score: 0.88. The distribution of these features differs most from real data: Sex (KS=0.30), EKG results (KS=0.26), Slope of ST (KS=0.26).  Utility Score: 0.96. Synthetic model key drivers: Chest pain type, Thallium, Number of vessels fluro. Model generalizes reasonably well. Privacy Score: 0.01. High risk of leakage (close to real records). "
+    },
+    "feature_swap": {
+        "scores": {
+            "augmentation_name": "feature_swap",
+            "fidelity": 1.0,
+            "utility": 0.9925925925925926,
+            "privacy": 0.007373235914381558,
+            "sdqi": 0.7985116842199134
+        },
+        "fidelity_analysis": "Fidelity Score: 1.00. The distribution of these features differs most from real data: Age (KS=0.00), Sex (KS=0.00), Chest pain type (KS=0.00). ",
+        "utility_analysis": "Utility Score: 0.99. Synthetic model key drivers: Thallium, Chest pain type, Number of vessels fluro. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.01. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.80. Fidelity Score: 1.00. The distribution of these features differs most from real data: Age (KS=0.00), Sex (KS=0.00), Chest pain type (KS=0.00).  Utility Score: 0.99. Synthetic model key drivers: Thallium, Chest pain type, Number of vessels fluro. Model generalizes reasonably well. Privacy Score: 0.01. High risk of leakage (close to real records). "
+    },
+    "column_permutation": {
+        "scores": {
+            "augmentation_name": "column_permutation",
+            "fidelity": 1.0,
+            "utility": 0.951831103820984,
+            "privacy": 0.07025049180362525,
+            "sdqi": 0.7947825398891186
+        },
+        "fidelity_analysis": "Fidelity Score: 1.00. The distribution of these features differs most from real data: Age (KS=0.00), Sex (KS=0.00), Chest pain type (KS=0.00). ",
+        "utility_analysis": "Utility Score: 0.95. Synthetic model key drivers: Chest pain type, Thallium, Number of vessels fluro. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.07. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.79. Fidelity Score: 1.00. The distribution of these features differs most from real data: Age (KS=0.00), Sex (KS=0.00), Chest pain type (KS=0.00).  Utility Score: 0.95. Synthetic model key drivers: Chest pain type, Thallium, Number of vessels fluro. Model generalizes reasonably well. Privacy Score: 0.07. High risk of leakage (close to real records). "
+    },
+    "feature_dropout": {
+        "scores": {
+            "augmentation_name": "feature_dropout",
+            "fidelity": 0.9708994708994709,
+            "utility": 1.0,
+            "privacy": 0.044978981470125606,
+            "sdqi": 0.7973555846538135
+        },
+        "fidelity_analysis": "Fidelity Score: 0.97. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.41), Age (KS=0.00), Sex (KS=0.00). ",
+        "utility_analysis": "Utility Score: 1.00. Synthetic model key drivers: Thallium, Chest pain type, Max HR. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.04. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.80. Fidelity Score: 0.97. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.41), Age (KS=0.00), Sex (KS=0.00).  Utility Score: 1.00. Synthetic model key drivers: Thallium, Chest pain type, Max HR. Model generalizes reasonably well. Privacy Score: 0.04. High risk of leakage (close to real records). "
+    },
+    "mixup": {
+        "scores": {
+            "augmentation_name": "mixup",
+            "fidelity": 0.8373015873015873,
+            "utility": 0.8766137566137566,
+            "privacy": 0.15837544422466374,
+            "sdqi": 0.7172412264110704
+        },
+        "fidelity_analysis": "Fidelity Score: 0.84. The distribution of these features differs most from real data: EKG results (KS=0.27), Chest pain type (KS=0.24), Number of vessels fluro (KS=0.24). ",
+        "utility_analysis": "Utility Score: 0.88. Synthetic model key drivers: Number of vessels fluro, Chest pain type, Slope of ST. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.16. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.72. Fidelity Score: 0.84. The distribution of these features differs most from real data: EKG results (KS=0.27), Chest pain type (KS=0.24), Number of vessels fluro (KS=0.24).  Utility Score: 0.88. Synthetic model key drivers: Number of vessels fluro, Chest pain type, Slope of ST. Model generalizes reasonably well. Privacy Score: 0.16. High risk of leakage (close to real records). "
+    },
+    "shuffle_within_class": {
+        "scores": {
+            "augmentation_name": "shuffle_within_class",
+            "fidelity": 1.0,
+            "utility": 1.0,
+            "privacy": 0.0,
+            "sdqi": 0.8
+        },
+        "fidelity_analysis": "Fidelity Score: 1.00. The distribution of these features differs most from real data: Age (KS=0.00), Sex (KS=0.00), Chest pain type (KS=0.00). ",
+        "utility_analysis": "Utility Score: 1.00. Synthetic model key drivers: Chest pain type, Number of vessels fluro, Thallium. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.00. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.80. Fidelity Score: 1.00. The distribution of these features differs most from real data: Age (KS=0.00), Sex (KS=0.00), Chest pain type (KS=0.00).  Utility Score: 1.00. Synthetic model key drivers: Chest pain type, Number of vessels fluro, Thallium. Model generalizes reasonably well. Privacy Score: 0.00. High risk of leakage (close to real records). "
+    },
+    "random_oversample": {
+        "scores": {
+            "augmentation_name": "random_oversample",
+            "fidelity": 0.9618253968253968,
+            "utility": 0.9406879749692372,
+            "privacy": 0.0,
+            "sdqi": 0.7610053487178536
+        },
+        "fidelity_analysis": "Fidelity Score: 0.96. The distribution of these features differs most from real data: Chest pain type (KS=0.08), ST depression (KS=0.06), BP (KS=0.05). ",
+        "utility_analysis": "Utility Score: 0.94. Synthetic model key drivers: Chest pain type, Exercise angina, Thallium. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.00. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.76. Fidelity Score: 0.96. The distribution of these features differs most from real data: Chest pain type (KS=0.08), ST depression (KS=0.06), BP (KS=0.05).  Utility Score: 0.94. Synthetic model key drivers: Chest pain type, Exercise angina, Thallium. Model generalizes reasonably well. Privacy Score: 0.00. High risk of leakage (close to real records). "
+    },
+    "smote": {
+        "scores": {
+            "augmentation_name": "smote",
+            "fidelity": 0.971005291005291,
+            "utility": 1.0,
+            "privacy": 0.004623395735519591,
+            "sdqi": 0.7893267955492204
+        },
+        "fidelity_analysis": "Fidelity Score: 0.97. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.05), Slope of ST (KS=0.04), Thallium (KS=0.04). ",
+        "utility_analysis": "Utility Score: 1.00. Synthetic model key drivers: Thallium, Chest pain type, Number of vessels fluro. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.00. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.79. Fidelity Score: 0.97. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.05), Slope of ST (KS=0.04), Thallium (KS=0.04).  Utility Score: 1.00. Synthetic model key drivers: Thallium, Chest pain type, Number of vessels fluro. Model generalizes reasonably well. Privacy Score: 0.00. High risk of leakage (close to real records). "
+    },
+    "adasyn": {
+        "scores": {
+            "augmentation_name": "adasyn",
+            "fidelity": 0.9803753417847377,
+            "utility": 1.0,
+            "privacy": 0.005773532691156134,
+            "sdqi": 0.7933048432521264
+        },
+        "fidelity_analysis": "Fidelity Score: 0.98. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.03), Slope of ST (KS=0.03), Exercise angina (KS=0.02). ",
+        "utility_analysis": "Utility Score: 1.00. Synthetic model key drivers: Number of vessels fluro, Chest pain type, ST depression. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.01. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.79. Fidelity Score: 0.98. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.03), Slope of ST (KS=0.03), Exercise angina (KS=0.02).  Utility Score: 1.00. Synthetic model key drivers: Number of vessels fluro, Chest pain type, ST depression. Model generalizes reasonably well. Privacy Score: 0.01. High risk of leakage (close to real records). "
+    },
+    "borderline_smote": {
+        "scores": {
+            "augmentation_name": "borderline_smote",
+            "fidelity": 0.9770899470899471,
+            "utility": 1.0,
+            "privacy": 0.006505157237643644,
+            "sdqi": 0.7921370102835076
+        },
+        "fidelity_analysis": "Fidelity Score: 0.98. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.05), Exercise angina (KS=0.03), Cholesterol (KS=0.03). ",
+        "utility_analysis": "Utility Score: 1.00. Synthetic model key drivers: Number of vessels fluro, Chest pain type, Thallium. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.01. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.79. Fidelity Score: 0.98. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.05), Exercise angina (KS=0.03), Cholesterol (KS=0.03).  Utility Score: 1.00. Synthetic model key drivers: Number of vessels fluro, Chest pain type, Thallium. Model generalizes reasonably well. Privacy Score: 0.01. High risk of leakage (close to real records). "
+    },
+    "smote_enn": {
+        "scores": {
+            "augmentation_name": "smote_enn",
+            "fidelity": 0.9367724867724868,
+            "utility": 0.8222222222222222,
+            "privacy": 0.005725798125474965,
+            "sdqi": 0.7047430432229786
+        },
+        "fidelity_analysis": "Fidelity Score: 0.94. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.13), Max HR (KS=0.10), ST depression (KS=0.09). ",
+        "utility_analysis": "Utility Score: 0.82. Synthetic model key drivers: Thallium, Number of vessels fluro, Chest pain type. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.01. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.70. Fidelity Score: 0.94. The distribution of these features differs most from real data: Number of vessels fluro (KS=0.13), Max HR (KS=0.10), ST depression (KS=0.09).  Utility Score: 0.82. Synthetic model key drivers: Thallium, Number of vessels fluro, Chest pain type. Model generalizes reasonably well. Privacy Score: 0.01. High risk of leakage (close to real records). "
+    },
+    "kde_sampling": {
+        "scores": {
+            "augmentation_name": "kde_sampling",
+            "fidelity": 0.973015873015873,
+            "utility": 0.9554713053820992,
+            "privacy": 0.0,
+            "sdqi": 0.7713948713591889
+        },
+        "fidelity_analysis": "Fidelity Score: 0.97. The distribution of these features differs most from real data: Cholesterol (KS=0.07), FBS over 120 (KS=0.05), BP (KS=0.03). ",
+        "utility_analysis": "Utility Score: 0.96. Synthetic model key drivers: Number of vessels fluro, ST depression, Thallium. Model generalizes reasonably well.",
+        "privacy_analysis": "Privacy Score: 0.00. High risk of leakage (close to real records). ",
+        "summary": "Overall SDQI: 0.77. Fidelity Score: 0.97. The distribution of these features differs most from real data: Cholesterol (KS=0.07), FBS over 120 (KS=0.05), BP (KS=0.03).  Utility Score: 0.96. Synthetic model key drivers: Number of vessels fluro, ST depression, Thallium. Model generalizes reasonably well. Privacy Score: 0.00. High risk of leakage (close to real records). "
+    },
+    "final_conclusion": {
+        "best_augmentation": "shuffle_within_class",
+        "reasoning": "shuffle_within_class achieved the highest SDQI (0.800). It demonstrates strong distributional fidelity, excellent utility. Compared to others, it offers the best balance of quality, utility, and privacy.",
+        "detailed_comparison": "See table data for full comparison."
+    }
+}

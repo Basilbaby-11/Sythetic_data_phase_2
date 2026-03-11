@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDQI Augmentation Evaluation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SDQI Evaluator</h1>
+            <p>Compare Data Augmentation Algorithms with Explainable AI</p>
+        </header>
+
+        <!-- SCREEN 1: Upload -->
+        <section id="step-1" class="step active">
+            <h2>1. Upload Dataset</h2>
+            <div class="upload-box">
+                <input type="file" id="csvFile" accept=".csv">
+                <p>Upload your CSV file (must have target column)</p>
+            </div>
+            <button id="btn-evaluate" class="primary-btn">Run Evaluation</button>
+            <div id="loader" class="hidden">
+                <div class="spinner"></div>
+                <p>Running pre-processing, augmentation, and SDQI evaluation...</p>
+            </div>
+        </section>
+
+        <!-- SCREEN 2: SDQI Results -->
+        <section id="step-2" class="step hidden">
+            <h2>2. SDQI Score Comparison</h2>
+            <p>Evaluation results for all augmentation techniques.</p>
+            <div class="table-container">
+                <table id="results-table">
+                    <thead>
+                        <tr>
+                            <th>Algorithm</th>
+                            <th>Fidelity</th>
+                            <th>Utility</th>
+                            <th>Privacy</th>
+                            <th>SDQI Score</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Rows injected by JS -->
+                    </tbody>
+                </table>
+            </div>
+            <button class="nav-btn" onclick="showStep(3)">Next: Feature Analysis &darr;</button>
+        </section>
+
+        <!-- SCREEN 3: Feature Description -->
+        <section id="step-3" class="step hidden">
+            <h2>3. Dataset & Feature Analysis</h2>
+            <div id="feature-summary">
+                <!-- Injected by JS -->
+            </div>
+            <button class="nav-btn" onclick="showStep(4)">Next: Conclusion &darr;</button>
+        </section>
+
+        <!-- SCREEN 4: Conclusion / XAI -->
+        <section id="step-4" class="step hidden">
+            <h2>4. Final Recommendation</h2>
+            <div class="card highlight">
+                <h3>Best Algorithm: <span id="best-algo-name">---</span></h3>
+                <p id="best-algo-reason">---</p>
+            </div>
+            
+            <div id="detailed-explanation">
+                <h3>Detailed Analysis</h3>
+                <div id="xai-container"></div>
+            </div>
+            
+            <button id="btn-download-csv" class="download-btn" onclick="downloadBestAugmentedCSV()">
+                ⬇ Download Best Augmented Dataset (CSV)
+            </button>
+            
+            <button class="nav-btn secondary" onclick="location.reload()">Start Over</button>
+        </section>
+    </div>
+    <script src="chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

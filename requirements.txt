@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+scipy
+imbalanced-learn
+shap
+python-multipart
